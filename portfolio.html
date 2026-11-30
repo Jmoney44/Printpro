@@ -40,9 +40,18 @@
         <article class="photo-card portfolio-card" hidden><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Colorful product and creative design inspiration"><div class="photo-card-body"><h2>Colorful Promotions</h2><p>Use color and contrast to make promotional materials stand out.</p></div></article>
       </div>
       <nav class="pagination" aria-label="Portfolio pages">
-        <button id="portfolioPrevious" type="button" disabled>← Previous</button>
-        <span id="portfolioPageStatus" aria-live="polite">Page 1 of 2 · Showing 1–9 of 18 designs</span>
-        <button id="portfolioNext" type="button">Next →</button>
+        <button class="pagination-control" id="portfolioPrevious" type="button" disabled>
+          <span class="pagination-arrow" aria-hidden="true">←</span><span>Previous</span>
+        </button>
+        <div class="pagination-center">
+          <span class="pagination-label">Portfolio gallery</span>
+          <strong class="pagination-page"><span id="portfolioCurrentPage">01</span><span class="pagination-divider">/</span><span id="portfolioTotalPages">02</span></strong>
+          <span class="pagination-status" id="portfolioPageStatus" aria-live="polite">Showing designs 1–9 of 18</span>
+          <span class="pagination-track" aria-hidden="true"><span id="portfolioProgress"></span></span>
+        </div>
+        <button class="pagination-control pagination-next" id="portfolioNext" type="button">
+          <span>Next page</span><span class="pagination-arrow" aria-hidden="true">→</span>
+        </button>
       </nav>
     </div></section>
     <section class="cta-section"><div class="container cta-inner"><div><p class="eyebrow light">Your project, next</p><h2>Let’s make something memorable.</h2><p>Tell us what you have in mind and we’ll help you plan the print.</p></div><div class="cta-actions"><a class="button button-primary whatsapp-link" data-message="Hello Printpro, I saw your portfolio page and would like a quote for a project." href="#">Discuss a Project <span>→</span></a></div></div></section>

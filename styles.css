@@ -158,11 +158,22 @@ footer{background:#0c2a52;color:white}.footer-main{display:grid;grid-template-co
 .photo-card h2,.photo-card h3 { margin:0 0 8px;color:var(--navy);font:700 19px "Manrope",sans-serif; }
 .photo-card p { margin:0 0 14px;color:var(--muted);font-size:13px;line-height:1.65; }
 .portfolio-gallery { scroll-margin-top:100px; }
-.pagination { display:flex;align-items:center;justify-content:center;gap:22px;margin-top:35px; }
-.pagination button { min-height:44px;padding:0 17px;border:1px solid var(--blue);border-radius:6px;background:#fff;color:var(--blue);font-size:13px;font-weight:700; }
-.pagination button:hover:not(:disabled) { background:var(--blue);color:#fff; }
-.pagination button:disabled { border-color:var(--line);color:#9aa0a8;cursor:not-allowed; }
-.pagination span { color:var(--muted);font-size:13px;text-align:center; }
+.pagination { width:min(100%,760px);display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;gap:18px;margin:42px auto 0;padding:18px 20px;border:1px solid #eee3e6;border-radius:12px;background:#fff;box-shadow:0 12px 32px rgba(23,33,43,.07); }
+.pagination-control { min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 16px;border:1px solid #eadfe3;border-radius:8px;background:#fbf8f9;color:var(--navy);font-size:13px;font-weight:700;transition:background .2s,border-color .2s,color .2s,transform .2s; }
+.pagination-control:hover:not(:disabled) { transform:translateY(-1px);border-color:var(--orange);background:#fff1f2;color:#c71924; }
+.pagination-control:focus-visible { outline:3px solid rgba(180,59,93,.25);outline-offset:2px; }
+.pagination-control:disabled { border-color:#f0eaec;background:#faf9fa;color:#a6a0a3;cursor:not-allowed; }
+.pagination-next { border-color:var(--orange);background:var(--orange);color:white; }
+.pagination-next:hover:not(:disabled) { border-color:#c71924;background:#c71924;color:white; }
+.pagination-next:disabled { border-color:#f0eaec;background:#faf9fa;color:#a6a0a3; }
+.pagination-arrow { font-size:17px;line-height:1; }
+.pagination-center { min-width:0;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center; }
+.pagination-label { color:var(--blue);font-size:9px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase; }
+.pagination-page { display:flex;align-items:center;gap:9px;color:var(--navy);font:800 21px/1 "Manrope",sans-serif;letter-spacing:.5px; }
+.pagination-divider { color:#c9bfc2;font-size:15px;font-weight:500; }
+.pagination-status { color:var(--muted);font-size:11px; }
+.pagination-track { width:100%;height:3px;overflow:hidden;border-radius:3px;background:#f0e9eb; }
+.pagination-track span { width:50%;height:100%;display:block;border-radius:inherit;background:linear-gradient(90deg,var(--blue),var(--orange));transition:width .3s ease; }
 .page-split { display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px; }
 .page-split img { width:100%;max-height:470px;object-fit:cover;border-radius:10px; }
 .page-split p { color:var(--muted);line-height:1.8; }
@@ -185,9 +196,12 @@ footer{background:#0c2a52;color:white}.footer-main{display:grid;grid-template-co
   .hero-art .photo-frame { height:300px; }
   .hero-photo { height:100%; }
   .photo-grid { grid-template-columns:1fr; }
-  .pagination { gap:10px;justify-content:space-between; }
-  .pagination button { padding:0 11px;font-size:12px; }
-  .pagination span { flex:1;font-size:11px; }
+  .pagination { grid-template-columns:minmax(0,1fr) minmax(92px,1.1fr) minmax(0,1fr);gap:8px;margin-top:28px;padding:12px 10px; }
+  .pagination-control { min-height:44px;gap:5px;padding:0 7px;font-size:11px; }
+  .pagination-arrow { font-size:15px; }
+  .pagination-page { font-size:18px; }
+  .pagination-label { font-size:8px;letter-spacing:1px; }
+  .pagination-status { font-size:9px;white-space:nowrap; }
   .page-hero { padding:58px 0 44px; }
   .page-hero h1 { font-size:42px; }
   .page-content { padding:54px 0; }

@@ -94,6 +94,9 @@ if (portfolioGallery) {
   const previousButton = document.getElementById("portfolioPrevious");
   const nextButton = document.getElementById("portfolioNext");
   const pageStatus = document.getElementById("portfolioPageStatus");
+  const currentPageLabel = document.getElementById("portfolioCurrentPage");
+  const totalPagesLabel = document.getElementById("portfolioTotalPages");
+  const progressBar = document.getElementById("portfolioProgress");
   let currentPage = 1;
 
   const showPage = () => {
@@ -104,7 +107,10 @@ if (portfolioGallery) {
     });
     previousButton.disabled = currentPage === 1;
     nextButton.disabled = currentPage === pageCount;
-    pageStatus.textContent = `Page ${currentPage} of ${pageCount} · Showing ${firstItem + 1}–${lastItem} of ${portfolioCards.length} designs`;
+    currentPageLabel.textContent = String(currentPage).padStart(2, "0");
+    totalPagesLabel.textContent = String(pageCount).padStart(2, "0");
+    pageStatus.textContent = `Showing designs ${firstItem + 1}–${lastItem} of ${portfolioCards.length}`;
+    progressBar.style.width = `${(currentPage / pageCount) * 100}%`;
   };
 
   previousButton.addEventListener("click", () => {
